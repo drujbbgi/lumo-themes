@@ -1,0 +1,175 @@
+<custom-style>
+  <style>
+    /* Import Roboto font */
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+    html {
+      /* Font Family - Roboto per style guide */
+      --lumo-font-family: 'Roboto', Arial, sans-serif;
+      
+      /* Font Sizes - matching style guide with mobile responsiveness */
+      --lumo-font-size-xxxl: clamp(28px, 5vw, 38px); /* Header 1 - responsive */
+      --lumo-font-size-xxl: clamp(20px, 4vw, 25px);  /* Header 2 - responsive */
+      --lumo-font-size-xl: clamp(17px, 3vw, 20px);
+      --lumo-font-size-l: 18px;                       /* Header 3 & 4 */
+      --lumo-font-size-m: 16px;                       /* Body text & Secondary button */
+      --lumo-font-size-s: 14px;                       /* Small text, links, main button */
+      --lumo-font-size-xs: clamp(12px, 2vw, 14px);
+      --lumo-font-size-xxs: 12px;
+      --lumo-font-size: 16px;
+      
+      /* Line Heights - per style guide */
+      --lumo-line-height-xxxl: 45px;  /* Header 1 */
+      --lumo-line-height-xxl: 35px;   /* Header 2 */
+      --lumo-line-height-xl: 28px;
+      --lumo-line-height-l: 24px;     /* Header 3, Header 4, Body */
+      --lumo-line-height-m: 24px;     /* Body text, Secondary button */
+      --lumo-line-height-s: 22px;     /* Small text, links, main button */
+      --lumo-line-height-xs: 20px;
+      
+      /* Colors - per style guide */
+      --lumo-primary-color: #024D82;
+      --lumo-primary-text-color: #024D82;
+      --lumo-primary-color-50pct: rgba(2, 77, 130, 0.5);
+      --lumo-primary-color-10pct: rgba(2, 77, 130, 0.1);
+      
+      --lumo-base-color: #FAFAFA;
+      --lumo-body-text-color: #4D4D4D;
+      --lumo-secondary-text-color: #4D4D4D;
+      --lumo-tertiary-text-color: #4D4D4D;
+      --lumo-contrast: #000000;
+      --lumo-contrast-90pct: rgba(0, 0, 0, 0.9);
+      --lumo-contrast-80pct: rgba(0, 0, 0, 0.8);
+      --lumo-contrast-70pct: rgba(0, 0, 0, 0.7);
+      --lumo-contrast-60pct: rgba(0, 0, 0, 0.6);
+      --lumo-contrast-50pct: rgba(0, 0, 0, 0.5);
+      --lumo-contrast-40pct: rgba(0, 0, 0, 0.4);
+      --lumo-contrast-30pct: rgba(0, 0, 0, 0.3);
+      --lumo-contrast-20pct: rgba(0, 0, 0, 0.2);
+      --lumo-contrast-10pct: rgba(0, 0, 0, 0.1);
+      --lumo-contrast-5pct: rgba(0, 0, 0, 0.05);
+    }
+    
+    /* Body text styling */
+    body {
+      font-family: var(--lumo-font-family);
+      font-size: var(--lumo-font-size-m);
+      line-height: var(--lumo-line-height-m);
+      color: var(--lumo-body-text-color);
+    }
+    
+    /* Header styles per style guide */
+    h1, .h1 {
+      font-size: var(--lumo-font-size-xxxl);
+      font-weight: 700;
+      line-height: var(--lumo-line-height-xxxl);
+      color: #024D82;
+    }
+    
+    h2, .h2 {
+      font-size: var(--lumo-font-size-xxl);
+      font-weight: 700;
+      line-height: var(--lumo-line-height-xxl);
+      color: #000000;
+    }
+    
+    h3, .h3 {
+      font-size: var(--lumo-font-size-l);
+      font-weight: 700;
+      line-height: var(--lumo-line-height-l);
+      color: #000000;
+    }
+    
+    h4, .h4 {
+      font-size: var(--lumo-font-size-l);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-l);
+      color: #024D82;
+    }
+    
+    /* Paragraph styling */
+    p {
+      font-size: var(--lumo-font-size-m);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-m);
+      color: #4D4D4D;
+    }
+    
+    /* Small text */
+    small, .small-text {
+      font-size: var(--lumo-font-size-s);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-s);
+      color: #4D4D4D;
+    }
+    
+    /* Link styling (top bar hyperlink) */
+    a {
+      font-size: var(--lumo-font-size-s);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-s);
+      color: #024D82;
+      text-decoration: underline;
+    }
+    
+    /* Main button styling */
+    vaadin-button[theme~="primary"],
+    .main-button {
+      font-family: var(--lumo-font-family);
+      font-size: var(--lumo-font-size-s);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-s);
+      text-transform: uppercase;
+      border: 1px solid #024D82;
+      background-color: #024D82;
+      color: #FAFAFA;
+    }
+    
+    /* Secondary button styling */
+    vaadin-button[theme~="secondary"],
+    .secondary-button {
+      font-family: var(--lumo-font-family);
+      font-size: var(--lumo-font-size-m);
+      font-weight: 400;
+      line-height: var(--lumo-line-height-m);
+      color: #4D4D4D;
+      background-color: transparent;
+      border: none;
+    }
+    
+    /* Mobile responsiveness - additional adjustments for small screens */
+    @media (max-width: 768px) {
+      html {
+        --lumo-font-size-m: 15px;
+        --lumo-font-size-s: 13px;
+        --lumo-line-height-m: 22px;
+        --lumo-line-height-s: 20px;
+      }
+      
+      body {
+        font-size: 15px;
+        line-height: 22px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      html {
+        --lumo-font-size-m: 14px;
+        --lumo-font-size-s: 12px;
+        --lumo-line-height-m: 20px;
+        --lumo-line-height-s: 18px;
+      }
+      
+      body {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+
+    [theme~="dark"] {
+      /* Dark theme overrides if needed */
+      --lumo-base-color: #1a1a1a;
+      --lumo-body-text-color: #e0e0e0;
+    }
+  </style>
+</custom-style>
